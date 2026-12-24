@@ -1,0 +1,144 @@
+@import "./tokens.css";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 14px;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+button {
+  font: inherit;
+  cursor: pointer;
+  border: 0;
+  background: none;
+  color: inherit;
+}
+a {
+  color: inherit;
+}
+.wrap {
+  max-width: 1220px;
+  margin: auto;
+  padding: 0 28px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 17px;
+  border-radius: 9px;
+  background: var(--green);
+  color: white;
+  font-weight: 700;
+  border: 1px solid var(--green);
+  text-decoration: none;
+}
+.btn:hover {
+  background: var(--green-dark);
+}
+.btn.secondary {
+  background: #fff;
+  color: var(--green);
+  border-color: #cbded0;
+}
+.btn.secondary:hover {
+  background: #eef5ee;
+}
+.btn.small {
+  font-size: 12px;
+  padding: 8px 12px;
+}
+
+.plain {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--green);
+  padding: 10px;
+  text-decoration: none;
+}
+input,
+select {
+  border: 1px solid #dce6dd;
+  border-radius: 9px;
+  padding: 11px 12px;
+  background: white;
+  color: var(--ink);
+  min-width: 0;
+  font: inherit;
+}
+input:focus-visible,
+select:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #77af8b;
+  outline-offset: 2px;
+}
+.muted {
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+.innerpage {
+  max-width: 1220px;
+  margin: auto;
+  padding: 42px 28px 65px;
+  min-height: 60vh;
+}
+
+.panel {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 22px;
+  margin-bottom: 18px;
+}
+
+.notice {
+  background: #fff7e8;
+  border: 1px solid #f1e2c6;
+  color: #775a31;
+  padding: 12px 15px;
+  border-radius: 10px;
+  line-height: 1.5;
+  margin-bottom: 18px;
+  font-size: 12px;
+}
+
+.pagehead {
+  margin-bottom: 22px;
+}
+.pagehead p {
+  margin-top: 6px;
+}
+.innerpage .pagehead h1 {
+  font-family: Georgia, serif;
+  font-size: 40px;
+  font-weight: 500;
+  letter-spacing: -1.3px;
+}
+
+@media (max-width: 700px) {
+  .innerpage {
+    padding: 30px 18px 40px;
+  }
+  .innerpage .pagehead h1 {
+    font-size: 30px;
+  }
+  .panel {
+    padding: 15px;
+  }
+}

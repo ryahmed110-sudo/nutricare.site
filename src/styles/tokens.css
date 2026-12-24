@@ -1,0 +1,14 @@
+:root {
+  --ink: #173d35;
+  --green: #207d5b;
+  --green-dark: #176446;
+  --muted: #657972;
+  --line: #e1e9e2;
+  --bg: #f5f7f3;
+  --white: #ffffff;
+  --soft: #e7f2e7;
+  --gold: #966729;
+
+  --radius: 14px;
+  --font: "Inter", Arial, sans-serif;
+}

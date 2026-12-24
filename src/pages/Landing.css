@@ -1,0 +1,315 @@
+.landinghero {
+  background: #f0f2e7;
+  overflow: hidden;
+}
+.hero-layout {
+  min-height: 565px;
+  display: grid;
+  grid-template-columns: 1.06fr 0.94fr;
+  align-items: center;
+  gap: 48px;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  font-weight: 800;
+  color: #487744;
+  margin-bottom: 20px;
+}
+.kicker::before {
+  content: "";
+  width: 24px;
+  height: 2px;
+  background: #6c9c61;
+}
+
+.landinghero h1 {
+  font-family: Georgia, serif;
+  font-weight: 500;
+  font-size: clamp(48px, 6vw, 80px);
+  line-height: 1.03;
+  letter-spacing: -3.5px;
+  color: #153e32;
+}
+.landinghero h1 em {
+  font-weight: 400;
+  color: #4b824c;
+  font-style: italic;
+}
+.lead {
+  font-size: 17px;
+  line-height: 1.7;
+  color: #52675a;
+  max-width: 490px;
+  margin: 24px 0 30px;
+}
+.ctas {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.ctas .btn {
+  padding: 15px 22px;
+  border-radius: 6px;
+}
+.landinghero .btn.secondary {
+  background: transparent;
+}
+.hero-proof {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: #65786b;
+  margin-top: 23px;
+}
+.hero-proof span::before {
+  content: "✓";
+  color: #3b8353;
+  margin-right: 5px;
+  font-weight: bold;
+}
+
+.hero-photo {
+  position: relative;
+  isolation: isolate;
+  padding: 12px 12px 20px;
+}
+.hero-photo::before {
+  content: "";
+  position: absolute;
+  inset: 0 20px 0 35px;
+  background: #dbe7c8;
+  border-radius: 49% 49% 13% 13%;
+  z-index: -1;
+  transform: rotate(5deg);
+}
+.hero-photo img {
+  display: block;
+  width: 100%;
+  height: 460px;
+  object-fit: cover;
+  border-radius: 48% 48% 15px 15px;
+  box-shadow: 0 15px 40px #183c2220;
+}
+.photo-note {
+  position: absolute;
+  left: -9px;
+  bottom: 40px;
+  background: #fff;
+  box-shadow: 0 8px 25px #153d3220;
+  border-radius: 12px;
+  padding: 15px 18px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.photo-note strong {
+  display: block;
+  font-size: 14px;
+}
+.photo-note small {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.ribbon {
+  border-bottom: 1px solid var(--line);
+  background: #fff;
+}
+.ribbon .wrap {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  flex-wrap: wrap;
+  color: #47684f;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.section {
+  padding-top: 72px;
+  padding-bottom: 72px;
+}
+.section-title {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 30px;
+}
+.section-title h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 4vw, 45px);
+  font-weight: 500;
+  letter-spacing: -1.7px;
+  line-height: 1.15;
+  margin-bottom: 12px;
+}
+.section-title p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+.goal-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+}
+.stepcard,
+.goalcard {
+  background: #fff;
+  border: 1px solid var(--line);
+  padding: 26px;
+  border-radius: 15px;
+  min-height: 170px;
+}
+.stepnum {
+  font-family: Georgia, serif;
+  font-size: 34px;
+  color: #6e9660;
+  margin-bottom: 18px;
+}
+.stepcard h3,
+.goalcard h3 {
+  font-size: 19px;
+  margin-bottom: 9px;
+}
+.stepcard p,
+.goalcard p {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+.goalcard {
+  padding: 18px;
+  min-height: 156px;
+}
+.goalcard h3 {
+  font-size: 16px;
+}
+.goalcard p {
+  font-size: 13px;
+}
+.goalicon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  background: var(--soft);
+  color: var(--green);
+  border-radius: 10px;
+  margin-bottom: 14px;
+  font-size: 18px;
+}
+
+.endcta {
+  background: #184835;
+  color: white;
+  text-align: center;
+  padding: 55px 20px;
+}
+.endcta h2 {
+  font-family: Georgia, serif;
+  font-size: 37px;
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+.endcta p {
+  color: #dce8d9;
+  line-height: 1.6;
+  margin-bottom: 23px;
+}
+.endcta .btn {
+  background: #e8efcc;
+  color: #184835;
+  border-color: #e8efcc;
+}
+
+@media (max-width: 900px) {
+  .hero-layout {
+    gap: 22px;
+    min-height: 480px;
+  }
+  .hero-photo img {
+    height: 365px;
+  }
+  .goal-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (max-width: 700px) {
+  .wrap {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+  .hero-layout {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 26px;
+    padding-top: 39px;
+    padding-bottom: 35px;
+  }
+  .landinghero h1 {
+    font-size: 48px;
+    letter-spacing: -2px;
+  }
+  .lead {
+    font-size: 15px;
+    margin: 17px 0 22px;
+  }
+  .hero-photo {
+    max-width: 420px;
+    width: 100%;
+    margin: 0 auto;
+  }
+  .hero-photo img {
+    height: 330px;
+  }
+  .photo-note {
+    left: 0;
+    bottom: 25px;
+  }
+  .ribbon .wrap {
+    justify-content: center;
+    font-size: 11px;
+  }
+  .section {
+    padding-top: 45px;
+    padding-bottom: 45px;
+  }
+  .steps-grid {
+    grid-template-columns: 1fr;
+  }
+  .stepcard {
+    min-height: 0;
+    padding: 20px;
+  }
+  .goal-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .goalcard {
+    min-height: 0;
+  }
+  .hero-proof {
+    gap: 9px;
+  }
+  .section-title h2 {
+    font-size: 32px;
+  }
+  .endcta h2 {
+    font-size: 30px;
+  }
+}
